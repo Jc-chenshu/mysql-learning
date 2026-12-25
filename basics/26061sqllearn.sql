@@ -1,0 +1,15 @@
+USE test_db;
+SELECT id FROM user WHERE name = '张三';
+SELECT id FROM user WHERE name = '李四';
+DELETE FROM user WHERE name = '张三' AND id = 1;
+DELETE FROM user WHERE name = '张三' AND id = 3;
+DELETE FROM user WHERE name = '张三' AND id = 5;
+DELETE FROM user WHERE name = '张三' AND id = 7;
+DELETE FROM user WHERE name = '张三' AND id = 9;
+DELETE FROM user WHERE name = '李四' AND id = 2;
+DELETE FROM user WHERE name = '李四' AND id = 4;
+DELETE FROM user WHERE name = '李四' AND id = 6;
+DELETE FROM user WHERE name = '李四' AND id = 8;
+INSERT INTO user (name, age) VALUES ('王五', 19);
+DELETE FROM user WHERE id=12;
+SELECT * FROM user;
